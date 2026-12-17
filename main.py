@@ -28,7 +28,23 @@ def audit(text: str) -> list[str]:
             problems.append(f"required beat missing: {phrase}")
     if text.count("?") < 2:
         problems.append("subject question and CTA question both present")
+    problems.extend(polish(text))
     return problems
+
+
+def polish(text: str) -> list[str]:
+    """Second pass: pieces in send order, one CTA, easy exit last."""
+    notes = []
+    order = [text.index(s) for s in ("Subjects", "Hi {{firstName}}", "12-minute", "Follow-up (day 3)")]
+    if order != sorted(order):
+        notes.append("subjects, opener, CTA, follow-up in order")
+    if text.count("12-minute") != 1:
+        notes.append("one clear call to action")
+    if "no deck, no pitch call" not in text:
+        notes.append("low-friction promise stays")
+    if not text.rstrip().endswith("gets you the teardown today."):
+        notes.append("follow-up closes with the easy yes")
+    return notes
 
 
 def main() -> int:
