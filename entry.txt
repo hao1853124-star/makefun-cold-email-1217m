@@ -1,0 +1,7 @@
+COLD EMAIL FORMULA — fill every {{blank}}, delete the rest, send.
+Subjects (pick one): 1) {{firstName}}, quick idea for {{company}}  2) {{pain}} at {{company}}?  3) Worth a look, {{firstName}}?
+Hi {{firstName}} — saw {{specific trigger: launch/hire/post}} at {{company}}; congrats on {{one real detail}}.
+Most {{role}}s tell us {{pain}} eats {{hours}} a week. We help {{peer type}} {{measurable outcome}} without {{usual trade-off}}. {{One proof line — only if true: customer + result.}}
+Open to a 12-minute look on {{day}}? Or reply "send" and I'll share a 3-bullet teardown for {{company}} — no deck, no pitch call.
+{{Your name}}, {{title}}
+Follow-up (day 3): {{firstName}}, floating this up once. If {{pain}} isn't a priority this quarter, reply "later" and I'll close the loop. If it is, "send" gets you the teardown today.
